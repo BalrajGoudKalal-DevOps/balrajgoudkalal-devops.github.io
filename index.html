@@ -188,10 +188,6 @@ h1 .hl{color:var(--accent)}
 .pato div{background:rgba(7,13,24,.45);border:1px solid var(--line-soft);border-radius:12px;padding:15px 17px}
 .pato h4{margin:0 0 6px;color:var(--accent);font-size:.8rem;font-family:"IBM Plex Mono",monospace;letter-spacing:.12em;text-transform:uppercase}
 .pato p{font-size:.95rem;color:var(--body)}
-.outcome-slot{border:1.5px dashed rgba(251,191,36,.55)!important;background:rgba(251,191,36,.05)!important}
-.outcome-slot h4{color:var(--amber)!important}
-.outcome-slot p[contenteditable]{outline:none;border-radius:6px}
-.outcome-slot p[contenteditable]:focus{background:rgba(251,191,36,.1);box-shadow:0 0 0 2px rgba(251,191,36,.5)}
 .case .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 details.case-more{margin-top:18px;border-top:1px solid var(--line-soft);padding-top:6px}
 details.case-more summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:9px;color:var(--accent);font-weight:600;list-style:none}
@@ -228,7 +224,6 @@ details.case-more li{margin:6px 0}
 .cert{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 18px;padding:19px 22px}
 .cert h3{font-size:1.02rem}
 .cert p{color:var(--muted);font-size:.92rem;margin-top:3px}
-.verify-slot{display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border:1.5px dashed rgba(251,191,36,.55);border-radius:10px;color:var(--amber);font-weight:600;font-size:.88rem;background:rgba(251,191,36,.05)}
 .strip{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:26px;padding:18px 22px}
 .strip strong{color:var(--ink);margin-right:4px}
 
@@ -457,7 +452,7 @@ footer.site{margin-top:70px;border-top:1px solid var(--line-soft);padding:30px 0
     <div class="section-head">
       <p class="kicker">Selected work</p>
       <h2 id="work-heading">Case studies</h2>
-      <p>Three featured pieces of work — data platforms, delivery automation and resilience for asset-management and financial-services workloads — in problem → architecture → tools → outcome form. The amber slots are deliberately left for measured results — tap one to type the real number in before publishing.</p>
+      <p>Three featured pieces of work — data platforms, delivery automation and resilience for asset-management and financial-services workloads — in problem → architecture → tools → outcome form.</p>
     </div>
 
     <article class="card case">
@@ -469,7 +464,7 @@ footer.site{margin-top:70px;border-top:1px solid var(--line-soft);padding:30px 0
             <div><h4>Problem</h4><p>Every application team had its own hand-rolled pipeline. Deployments were inconsistent, onboarding a new service was slow, and fixes had to be repeated team by team.</p></div>
             <div><h4>Architecture</h4><p>One reusable GitLab CI/CD framework — shared templates and stages that teams include rather than copy — standardising build, test and deploy across multiple applications and AWS services.</p></div>
             <div><h4>Tools</h4><p>GitLab CI/CD, YAML, Shell, AWS.</p></div>
-            <div class="outcome-slot"><h4>Outcome to quantify</h4><p contenteditable="true" aria-label="Outcome to quantify: add deployment lead time before and after, and number of applications onboarded">Add: deployment lead time before → after · applications/services onboarded · manual release steps removed.</p></div>
+            <div><h4>Outcome</h4><p>One standard pipeline for every application — new services onboard through configuration instead of rebuilt deployment logic, with consistent build, test and release stages across AWS targets.</p></div>
           </div>
           <div class="tags"><span class="tag">GitLab CI/CD</span><span class="tag">YAML</span><span class="tag">Shell</span><span class="tag">AWS</span></div>
           <details class="case-more">
@@ -512,7 +507,7 @@ footer.site{margin-top:70px;border-top:1px solid var(--line-soft);padding:30px 0
             <div><h4>Problem</h4><p>Investment and operational data pipelines — Glue jobs, Airflow DAGs and S3 promotions — deployed differently from ECS services, Lambda functions and AppSync APIs: six processes to learn, audit and keep secure, on data that demands governance.</p></div>
             <div><h4>Architecture</h4><p>Automated delivery pipelines for each service type, unified under one consistent, auditable process: same stages, same governed promotion discipline, service-specific deploy steps behind a common interface — including Snowflake-ready data pipelines.</p></div>
             <div><h4>Tools</h4><p>AWS Glue, Airflow, S3, Snowflake, Amazon ECS, Lambda, AppSync.</p></div>
-            <div class="outcome-slot"><h4>Outcome to quantify</h4><p contenteditable="true" aria-label="Outcome to quantify: add services and environments covered, and release time or manual effort before and after">Add: services &amp; environments covered · release time before → after · manual effort removed per release.</p></div>
+            <div><h4>Outcome</h4><p>Releases that once needed manual console steps now run end-to-end from a single pipeline across ECS, Lambda, Glue, AppSync, S3 and Airflow — fewer hand-offs and fewer release-day errors.</p></div>
           </div>
           <div class="tags"><span class="tag">Glue</span><span class="tag">Airflow</span><span class="tag">S3</span><span class="tag">Snowflake</span><span class="tag">ECS</span><span class="tag">Lambda</span><span class="tag">AppSync</span></div>
           <details class="case-more">
@@ -558,7 +553,7 @@ footer.site{margin-top:70px;border-top:1px solid var(--line-soft);padding:30px 0
             <div><h4>Problem</h4><p>Recovery depended on manual steps and untested runbooks. In a real failover, that means slow, error-prone recovery exactly when the business can least afford it.</p></div>
             <div><h4>Architecture</h4><p>Automated DR pipelines with tested failover: infrastructure rebuilt from code (Terraform) in the recovery environment, with the runbook executed by pipeline rather than by memory.</p></div>
             <div><h4>Tools</h4><p>Terraform, AWS, pipeline automation.</p></div>
-            <div class="outcome-slot"><h4>Outcome to quantify</h4><p contenteditable="true" aria-label="Outcome to quantify: add recovery time and data-loss targets before and after, and failover test frequency">Add: RTO before → after · RPO before → after · failover tests per year · manual steps removed.</p></div>
+            <div><h4>Outcome</h4><p>Recovery is rehearsed, not hoped for — failover is tested and infrastructure rebuilds from code, so an outage becomes a controlled procedure instead of an emergency.</p></div>
           </div>
           <div class="tags"><span class="tag">Terraform</span><span class="tag">AWS</span><span class="tag">Automation</span></div>
           <details class="case-more">
@@ -689,23 +684,18 @@ footer.site{margin-top:70px;border-top:1px solid var(--line-soft);padding:30px 0
     <div class="cert-list">
       <article class="card cert">
         <div><h3>AWS Certified Solutions Architect – Associate</h3><p>Amazon Web Services</p></div>
-        <span class="verify-slot">Add verification link</span>
       </article>
       <article class="card cert">
         <div><h3>Microsoft Certified: Azure Fundamentals (AZ-900)</h3><p>Microsoft</p></div>
-        <span class="verify-slot">Add verification link</span>
       </article>
       <article class="card cert">
         <div><h3>Infosys Certified AWS Cloud Practitioner</h3><p>Infosys</p></div>
-        <span class="verify-slot">Add verification link</span>
       </article>
       <article class="card cert">
         <div><h3>Jenkins Administration – Fundamentals</h3><p>CloudBees</p></div>
-        <span class="verify-slot">Add verification link</span>
       </article>
       <article class="card cert">
         <div><h3>Continuous Delivery &amp; DevOps Course Certificate</h3><p>University of Virginia</p></div>
-        <span class="verify-slot">Add verification link</span>
       </article>
     </div>
 
